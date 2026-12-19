@@ -1,0 +1,8 @@
+# Where this project's tasks live (intent v5, scripts/intent_tasks.py).
+intent_version = "5.2.0"  # the intent-system version this project follows (sync-project.sh)
+backends = ["linear"]
+areas = ["Product", "Dev workflow", "Studio", "Engine and models", "Install and phone"]  # one per docs/intent/developer/ area page
+
+[linear]
+team = "PRJ"  # shared Linear team "Projects"
+project = "Local Image Studio"
